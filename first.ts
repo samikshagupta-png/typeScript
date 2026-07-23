@@ -1,3 +1,4 @@
+// function for greet
 function greet(person : string): string{
     return `hello ${person}, welcome in typescript`
 
@@ -6,6 +7,7 @@ function greet(person : string): string{
 const username: string ="samiksha";
 console.log(greet(username));
 
+// defining variables
 let drink = "water";
 let cups = Math.random() >0.5 ? 10 : '5';
 
@@ -21,9 +23,4 @@ let BookString = '{"name":"who moved my cheese"}';
 let BookObject = JSON.parse(BookString) as Book;
 console.log(BookObject);
 
-function getchai(kind:string| number){
-    if(typeof kind === 'string'){
-        return `Making ${kind} chai...`;
-    }
-    return `chai order :${kind}`;
-}
+//
