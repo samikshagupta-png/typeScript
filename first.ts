@@ -150,3 +150,23 @@ function makeorder(order:String){
 function logorder():void{
     console.log("order is ready");
 }
+
+// arrayenum
+const flavours:string[]=["choclate","vanila","strawberry"]
+const price:number[]=[200,400,700]
+const rating : Array<number> = [4.5,5.0]
+
+type recipe ={
+    name:string;
+    price:number
+
+}
+const menu:recipe[]=[
+    {name:"cake",price:400},
+    {name:"pie",price:40},
+]
+
+const table :number[][]=[
+    [1,2,3],
+    [4,5,6]
+]
