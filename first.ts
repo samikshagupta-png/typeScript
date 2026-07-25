@@ -170,3 +170,13 @@ const table :number[][]=[
     [1,2,3],
     [4,5,6]
 ]
+// tuples
+
+let chaiTuples:[string,number];
+chaiTuples =["masala",20]
+
+let userInfo:[string,number,boolean];
+// userInfo=["sam",100] //Type '[string, number]' is not assignable to type '[string, number, boolean]'.
+  
+userInfo=["sammy",99,true]
+
