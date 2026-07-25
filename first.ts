@@ -236,3 +236,31 @@ class chaimaker{
         this.heater.heat
     }
 }
+ //interface
+ interface drink{
+    flavour:string
+    price :number
+ }
+ const smoothie:drink ={
+    flavour:"vanila",
+    price:30,
+ }
+ interface shops{
+    readonly id :number,
+    name:string
+ }
+ const sa :shops = {id:1,name:"choclate"}
+
+//generics
+function wrapInArray<T>(item:T):T[]{
+    return[item]
+}
+wrapInArray("welcome")
+wrapInArray(25)
+wrapInArray({flavour:"vanila"})
+
+function pair<A,B>(a:A,b:B):[A,B]{
+    return[a,b]
+}
+pair("abc",20)
+
