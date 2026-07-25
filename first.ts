@@ -78,4 +78,27 @@ function studentmark(Type : student){
 
 }
 
+type Teatype ="masala" | "ginger" | "lemon"
+type Basechai ={tealeaves:number}
+type extra = {masala :number}
+type masalachai = Basechai&extra
+const cup:masalachai ={
+    tealeaves :2,
+    masala:1
+}
+type user ={
+    usernames:string;
+    bio? :string;
+}
+const u1 :user ={usernames:"hitesh"}
+const u2 :user ={usernames:"bio",bio:"hitesh.ai"}
 
+type config = {
+    readonly appname :string
+    version:number
+}
+const cfg:config={
+    appname:"xyz",
+    version :1
+}
+// cfg.appname="abc" //Cannot assign to 'appname' because it is a read-only property
