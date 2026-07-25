@@ -199,3 +199,40 @@ const enum level{
 }
 let t:[string,number] = ["chai",10]
 t.push("extra")
+//oops
+class drinks {
+    flavour:string;
+    price:number
+    constructor(flavour:string,price:number){
+        this.flavour=flavour
+        this.price=price
+    }
+}
+const masala=new drinks("shake",200)
+masala.flavour="spice"
+//access modifiers
+class cakes{
+    public flavours:string="redvelvet"
+    private secretingridients = "cardamon"
+    protected shapName ="cakeshop"
+    reveal(){
+        return this.secretingridients
+    }
+}
+class shop{
+    protected shopName="shopy"
+}
+class Branch extends shop{
+    getName(){
+        return this.shopName
+    }
+}
+class heater{
+    heat(){}
+}
+class chaimaker{
+    constructor(private heater:heater){}
+    make(){
+        this.heater.heat
+    }
+}
