@@ -180,3 +180,22 @@ let userInfo:[string,number,boolean];
   
 userInfo=["sammy",99,true]
 
+//enum
+enum cupSize{
+    small,
+    medium,
+    large
+}
+const size = cupSize.large
+enum status{
+    pending=100,
+    served,//101
+    cancelled//102
+}
+const enum level{
+    Low =1,
+    Medium=2,
+    high=3
+}
+let t:[string,number] = ["chai",10]
+t.push("extra")
