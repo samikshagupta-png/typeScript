@@ -102,3 +102,38 @@ const cfg:config={
     version :1
 }
 // cfg.appname="abc" //Cannot assign to 'appname' because it is a read-only property
+
+//objects
+const chai ={
+    name :"masalachai",
+    price:20,
+    ishot :true
+}
+let tea :{
+    name:string;
+    price:number;
+    ishot:boolean;
+}
+// declaring the datatype
+type tea ={
+    name:string;
+    price:number;
+    ishot:boolean;
+    ingredients:string[]
+}
+const u:tea ={
+    name:"brew",
+    price:120,
+    ishot:true,
+    ingredients:["a","c","d"]
+}
+type items ={name:string,quantity:number}
+type Address = {street:string,pin:number}
+
+// type Basicchaiinfo = pick <tea,"name" |"price" >;
+// const chaiinfo : Basicchaiinfo = {
+//     name :"lemon tea",
+//     price :30
+// }
+
+//function 
