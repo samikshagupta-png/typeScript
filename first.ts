@@ -137,3 +137,16 @@ type Address = {street:string,pin:number}
 // }
 
 //function 
+
+function classs(type:String,capacity:number){
+    console.log(`seat ${capacity} of ${type}`);
+
+}
+classs("XSE",120)
+function makeorder(order:String){
+    if (!order) return null
+    return order
+}
+function logorder():void{
+    console.log("order is ready");
+}
